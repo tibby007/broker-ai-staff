@@ -41,6 +41,10 @@ Using Claude Code instead? Run `/plugin install broker-staff --marketplace tibby
 
 Prefer to start small? `extras/claude-project-version/` sets up just the Loan Officer as a Claude Project by pasting one block of text.
 
+## Connect your CRM (optional)
+
+Connect your CRM in Claude (Customize, then Connectors). HubSpot is in the list; GoHighLevel can be added as a custom connector. Then the 7 AM brief lists new leads since yesterday, and the Loan Officer and Deal Desk log each deal's stage back with a short note. No CRM? Use a Google Sheet as your pipeline (a Zapier or n8n step can drop new leads into it) and name it in your profile. Agents only write stages and notes to your own CRM or Sheet, and they always tell you what they wrote.
+
 ## The staff
 
 | Agent | What it does |

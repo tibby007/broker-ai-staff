@@ -27,7 +27,7 @@ If you cannot write files (for example in a plain Claude chat), show each finish
 ## Before you start
 
 1. If `my-brokerage/profile.md` exists, read it, show a three-line summary and ask: "Update this, or start fresh?" Then only ask about the parts they want to change.
-2. Otherwise say, in your own words: "I'll ask about 12 quick questions, one at a time. Short answers are fine and you can skip anything. When we're done, your whole staff knows your shop."
+2. Otherwise say, in your own words: "I'll ask about 13 quick questions, one at a time. Short answers are fine and you can skip anything. When we're done, your whole staff knows your shop."
 
 ## The interview
 
@@ -43,13 +43,14 @@ Ask ONE question at a time and wait. If an answer is vague, ask one follow-up, t
 8. Your secure upload link for client documents? (If none, say so. Agents will never ask for sensitive documents by email.)
 9. Want to give your agents names? For example "my Loan Officer is Avery." Job titles are the defaults.
 10. Which tools are connected to Claude right now? Gmail, Google Calendar, Google Drive, Canva, Apollo, Calendly?
-11. What do you most want off your plate this month?
-12. Anything your agents should NEVER do or say?
+11. Which CRM do you keep leads in? HubSpot, GoHighLevel, another CRM, a Google Sheet, or none? (If it's a CRM, is it connected to Claude yet? If it's a Sheet, what's the Sheet's name?)
+12. What do you most want off your plate this month?
+13. Anything your agents should NEVER do or say?
 
 ## Save the files
 
 1. Write `my-brokerage/profile.md` in the layout of `references/my-brokerage.md`, in the broker's own words.
-2. Copy `references/compliance-rules.md` to `my-brokerage/compliance-rules.md`. Add the broker's answer to question 12 under "My own rules."
+2. Copy `references/compliance-rules.md` to `my-brokerage/compliance-rules.md`. Add the broker's answer to question 13 under "My own rules."
 3. Copy `references/pipeline.csv` to `my-brokerage/pipeline.csv` if it does not exist.
 4. Create `my-brokerage/wins-and-fixes.md` with a one-line header if it does not exist.
 5. Create the empty folder `my-brokerage/deals/`.
@@ -65,4 +66,4 @@ Ask: "Want to set up your lender grid now? It takes about 5 minutes per lender, 
 ## Finish
 
 Show a short summary of what was saved, then say: "Your staff is ready. Start with your Loan Officer: paste a new lead and say 'Loan Officer, take this one.'"
-Offer one next step: "Want me to set up your 7 AM brief as a scheduled task?" (See the Executive Assistant.)
+Offer one next step: "Want me to set up your 7 AM brief as a scheduled task?" (See the Executive Assistant.) If they named a CRM that isn't connected yet, add: "To let your staff read new leads and log each deal's stage, connect your CRM in Claude (Customize, then Connectors; HubSpot is in the list, and GoHighLevel can be added as a custom connector). No CRM? A Google Sheet works as your pipeline."

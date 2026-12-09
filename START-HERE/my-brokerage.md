@@ -33,6 +33,11 @@ Last updated:
 ## Tools connected to Claude
 - Gmail / Google Calendar / Google Drive / Canva / Apollo / Calendly / other:
 
+## My CRM
+- My CRM (HubSpot, GoHighLevel, other, Google Sheet, or none):
+- Connected to Claude? (yes / not yet):
+- Pipeline Google Sheet name (if I use a Sheet):
+
 ## What I want off my plate
 
 ## My own rules (never do or say)

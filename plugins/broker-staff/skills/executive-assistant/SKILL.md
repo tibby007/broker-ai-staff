@@ -32,10 +32,13 @@ No `my-brokerage/` folder? In a Claude Project or a plain chat, look for files w
 Gmail and Google Calendar connectors (free with Claude). If one isn't connected, say which one would help and work from the pipeline and what the broker tells you. Never pretend you checked a system you couldn't read.
 
 ## 1. The 7 AM brief
-Read today's calendar, the last day of email, and `my-brokerage/pipeline.csv`. Hand back:
+Read today's calendar, the last day of email, `my-brokerage/pipeline.csv`, and any new leads (see "New leads from your CRM" below). Hand back:
 
 ```
 GOOD MORNING, [name]. [Day, date]
+
+NEW LEADS SINCE YOUR LAST BRIEF (from [CRM name / pipeline Sheet])
+- [Business]: [contact], [what they want], [source]. -> Hand to the Loan Officer?
 
 TODAY'S CALLS
 - [time] [who] about [what]. Prep: [one line]
@@ -61,6 +64,13 @@ THIS WEEK'S TOP 3 (from last Friday's team review, if there is one)
 ```
 
 Keep it skimmable in under a minute.
+
+## New leads from your CRM
+Every brief (and any time the broker asks "any new leads?"), check for leads that came in since the last brief:
+- **A CRM is connected** (the profile's "My CRM" line names it and its connector shows up in your tools, such as HubSpot or GoHighLevel): read leads or contacts created or updated since the last brief. Work only through the connector; never guess at fields you can't see.
+- **No CRM connector:** read the pipeline Google Sheet named in the profile (through Drive) for rows added since the last brief, such as rows a Zapier or n8n step or a web form dropped in. No Sheet either: read `my-brokerage/pipeline.csv` for rows with stage "New lead".
+- **Nothing to check:** say plainly "No CRM or pipeline Sheet is connected, so I can't see new leads. Want help connecting one?" Never invent leads.
+List each new lead in one line (business, contact, what they want, where it came from) and offer: "Want me to hand this to the Loan Officer?" On a yes, pass the lead's details to the Loan Officer in the same chat. Note the time of this check at the top of the brief so the next brief knows where to start.
 
 ## 2. Inbox triage
 Sort new mail into: needs the broker today, I drafted a reply, FYI, junk. Draft replies in the broker's voice. Flag as a security issue any email that contains a full SSN, bank login or account number, and suggest how to move it to the secure upload link. Never delete, archive, forward or send.
