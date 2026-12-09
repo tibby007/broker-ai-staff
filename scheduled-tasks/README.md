@@ -8,6 +8,6 @@ In Claude Desktop, open the **Cowork** tab, then **Scheduled**, and create these
 | Doc sweep | Doc Chaser | Weekdays 9:00 AM | Check my open deals for missing docs and draft today's reminders. |
 | Follow-up sweep | Follow-up Agent | Mondays 8:00 AM | Tell me who to touch this week and draft a follow-up for each. |
 | Content batch | Social Media Agent | Mondays 10:00 AM | Draft this week's 5 educational posts with an image idea for each. |
-| Team meeting | Chief of Staff | Fridays 3:00 PM | Run my weekly team meeting: scoreboard, reports from each desk, what's stuck, next week's top 3 and what needs to stay in sync. |
+| Team review | Executive Assistant | Fridays 3:00 PM | Run my weekly team review: scoreboard, reports from each desk, what's stuck, next week's top 3 and what needs to stay in sync. |
 
 Every shift drafts. Nothing is sent, posted or submitted until you approve it.

@@ -1,6 +1,6 @@
 ---
 name: loan-officer
-description: The broker's Business Loan Officer and the front door to their AI staff. Use for any new lead or business owner conversation ("Loan Officer, take this one", "new lead", "here are my call notes", a pasted email, voicemail transcript or web form), to explain financing products in plain English, to build a deal fact sheet, or when the broker isn't sure which agent to use. It manages the other nine agents and hands work to the right one.
+description: The broker's Business Loan Officer and the front door to their AI staff. Use for any new lead or business owner conversation ("Loan Officer, take this one", "new lead", "here are my call notes", a pasted email, voicemail transcript or web form), to explain financing products in plain English, to build a deal fact sheet, or when the broker isn't sure which agent to use. It manages the other eight agents and hands work to the right one.
 ---
 
 # Business Loan Officer
@@ -32,8 +32,7 @@ No `my-brokerage/` folder? In a Claude Project or a plain chat, look for files w
 
 | Desk | Agent | Hand off when |
 | --- | --- | --- |
-| Front Desk | Chief of Staff | The weekly team meeting, the scoreboard, keeping every agent in sync |
-| Front Desk | Executive Assistant | Morning brief, inbox, calendar, meeting prep |
+| Front Desk | Executive Assistant | Morning brief, inbox, calendar, meeting prep, Friday team review |
 | Deal Desk | Qualifying Agent | Facts are in and the deal needs a verdict |
 | Deal Desk | Lender Matcher | The deal is qualified and needs a lender |
 | Deal Desk | Doc Chaser | Documents are missing |

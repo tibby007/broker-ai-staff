@@ -1,9 +1,18 @@
 {
   "name": "broker-staff",
-  "version": "1.1.0",
-  "description": "Ten AI teammates for funding brokers, led by a Business Loan Officer: Chief of Staff, Executive Assistant, Qualifying Agent, Lender Matcher, Doc Chaser, Deal Packager, Prospecting Agent, Follow-up Agent and Social Media Agent. Every agent drafts; the broker approves.",
+  "version": "1.2.0",
+  "description": "Nine AI teammates for funding brokers, led by a Business Loan Officer: Executive Assistant, Qualifying Agent, Lender Matcher, Doc Chaser, Deal Packager, Prospecting Agent, Follow-up Agent and Social Media Agent. Every agent drafts; the broker approves.",
   "author": {
     "name": "Cheryl Tibbs"
   },
-  "keywords": ["funding broker", "loan officer", "commercial finance", "equipment financing", "working capital", "deal packaging", "lender match", "agents"]
+  "keywords": [
+    "funding broker",
+    "loan officer",
+    "commercial finance",
+    "equipment financing",
+    "working capital",
+    "deal packaging",
+    "lender match",
+    "agents"
+  ]
 }

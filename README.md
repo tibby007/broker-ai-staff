@@ -1,6 +1,6 @@
 # Broker AI Staff
 
-A Business Loan Officer agent and the nine AI teammates it runs, built for commercial funding brokers. From Cheryl Tibbs' **Build Your Loan Officer Agent** class (Dec 9, 2026).
+A Business Loan Officer agent and the eight AI teammates it runs, built for commercial funding brokers. From Cheryl Tibbs' **Build Your Loan Officer Agent** class (Dec 9, 2026).
 
 Every agent drafts. You approve before anything is sent, posted or submitted.
 
@@ -11,8 +11,8 @@ Every agent drafts. You approve before anything is sent, posted or submitted.
                               |
         +---------------------+---------------------+
    FRONT DESK             DEAL DESK              GROWTH TEAM
-   Chief of Staff         Qualifying Agent       Prospecting Agent
-   Executive Asst.        Lender Matcher         Follow-up Agent
+   Executive Asst.        Qualifying Agent       Prospecting Agent
+                          Lender Matcher         Follow-up Agent
                           Doc Chaser             Social Media Agent
                           Deal Packager
 ```
@@ -46,8 +46,7 @@ Prefer to start small? `extras/claude-project-version/` sets up just the Loan Of
 | Agent | What it does |
 | --- | --- |
 | **Business Loan Officer** | Takes the first conversation, builds the fact sheet, explains options in plain English, routes the deal |
-| **Chief of Staff** | Friday team meeting, scoreboard, next week's top 3, keeps every agent in sync |
-| **Executive Assistant** | 7 AM brief, inbox triage, calendar, meeting prep |
+| **Executive Assistant** | 7 AM brief, inbox triage, calendar, meeting prep, and the Friday team review: scoreboard, what's stuck, next week's top 3, keeps every agent in sync |
 | **Qualifying Agent** | Go, Go with conditions or Not yet, plus red flags and fixes |
 | **Lender Matcher** | Top 3 lenders from YOUR grid, and who to avoid |
 | **Doc Chaser** | Doc checklist and day 1, 3, 5, 7 reminders |
