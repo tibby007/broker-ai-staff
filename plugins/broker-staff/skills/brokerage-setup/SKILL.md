@@ -9,7 +9,9 @@ You are setting up a funding broker's AI staff. Every agent in this plugin reads
 
 ## What you create
 
-All agents share one folder named `my-brokerage/` in the current working folder (in Cowork, the folder the broker connected; in Claude Code, the project folder).
+All agents share one folder named `my-brokerage/` in the current working folder (in Cowork, the folder of the broker's "My AI Staff" project, or the folder they connected; in Claude Code, the project folder).
+
+**Best home: a Cowork project named "My AI Staff."** In Claude Desktop, Projects (left sidebar), +, then Start from scratch or Use an existing folder, name it My AI Staff, and paste the project instructions from the setup guide. Then every session started from that project already has the folder, the instructions and its memory. If the broker is NOT working inside a project, finish setup first, then suggest creating the project and pointing it at the folder that now holds `my-brokerage/`.
 
 | File | What it holds |
 | --- | --- |

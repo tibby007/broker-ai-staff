@@ -31,11 +31,12 @@ No GitHub account needed.
 2. Open **Customize** in the left sidebar, then the **Plugins** tab.
 3. Click **Add**, choose **Add marketplace**, then **Add from a repository**, and enter: `tibby007/broker-ai-staff`
 4. Find **broker-staff** and install it.
-5. Connect a folder on your computer to Cowork (for example one named `My AI Staff`).
-6. Type **set me up**. The Brokerage Setup agent asks about 12 short questions and creates your `my-brokerage/` folder: profile, lender grid, pipeline and compliance rules.
-7. In **Customize**, open **Connectors** and connect Gmail, Google Calendar and Google Drive.
-8. Paste a lead and say **"Loan Officer, take this one."**
-9. Set the five scheduled shifts in `scheduled-tasks/README.md`.
+5. In the left sidebar, open **Projects**, click **+**, and choose **Start from scratch** (or **Use an existing folder**). Name it **My AI Staff** and paste these project instructions:
+   > This is my AI staff for my funding brokerage. Every agent reads the my-brokerage folder in this project first: profile, lender grid, pipeline, compliance rules and wins-and-fixes. Start with the Loan Officer for any new lead. Every agent drafts; I approve before anything is sent, posted or submitted.
+6. Open the **My AI Staff** project and start a task inside it. From now on, start every session from this project: the folder, instructions and memory are already there.
+7. Type **set me up**. The Brokerage Setup agent asks about 13 short questions and creates your `my-brokerage/` folder: profile, lender grid, pipeline and compliance rules. At the end, say yes when the Executive Assistant offers to set up your 5 shifts.
+8. In **Customize**, open **Connectors** and connect Gmail, Google Calendar and Google Drive (and your CRM, if you have one).
+9. Paste a lead and say **"Loan Officer, take this one."**
 
 Using Claude Code instead? Run `/plugin install broker-staff --marketplace tibby007/broker-ai-staff`.
 
