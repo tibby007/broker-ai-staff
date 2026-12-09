@@ -4,14 +4,14 @@
     "name": "Cheryl Tibbs"
   },
   "metadata": {
-    "description": "Broker AI Staff: a Business Loan Officer agent and the eight AI teammates it runs, built for commercial funding brokers. From Cheryl Tibbs' Build Your Loan Officer Agent class."
+    "description": "Broker AI Staff: a Business Loan Officer agent and the nine AI teammates it runs, built for commercial funding brokers. From Cheryl Tibbs' Build Your Loan Officer Agent class."
   },
   "plugins": [
     {
       "name": "broker-staff",
       "source": "./plugins/broker-staff",
-      "description": "Nine AI teammates for funding brokers, led by a Business Loan Officer: Executive Assistant, Qualifying Agent, Lender Matcher, Doc Chaser, Deal Packager, Prospecting Agent, Follow-up Agent and Social Media Agent. Every agent drafts; the broker approves.",
-      "version": "1.0.0"
+      "description": "Ten AI teammates for funding brokers, led by a Business Loan Officer: Chief of Staff, Executive Assistant, Qualifying Agent, Lender Matcher, Doc Chaser, Deal Packager, Prospecting Agent, Follow-up Agent and Social Media Agent. Every agent drafts; the broker approves.",
+      "version": "1.1.0"
     }
   ]
 }

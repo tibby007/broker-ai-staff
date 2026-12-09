@@ -1,6 +1,6 @@
 # Broker AI Staff
 
-A Business Loan Officer agent and the eight AI teammates it runs, built for commercial funding brokers. From Cheryl Tibbs' **Build Your Loan Officer Agent** class (Dec 9, 2026).
+A Business Loan Officer agent and the nine AI teammates it runs, built for commercial funding brokers. From Cheryl Tibbs' **Build Your Loan Officer Agent** class (Dec 9, 2026).
 
 Every agent drafts. You approve before anything is sent, posted or submitted.
 
@@ -11,8 +11,8 @@ Every agent drafts. You approve before anything is sent, posted or submitted.
                               |
         +---------------------+---------------------+
    FRONT DESK             DEAL DESK              GROWTH TEAM
-   Executive Asst.        Qualifying Agent       Prospecting Agent
-                          Lender Matcher         Follow-up Agent
+   Chief of Staff         Qualifying Agent       Prospecting Agent
+   Executive Asst.        Lender Matcher         Follow-up Agent
                           Doc Chaser             Social Media Agent
                           Deal Packager
 ```
@@ -35,7 +35,7 @@ No GitHub account needed.
 6. Type **set me up**. The Brokerage Setup agent asks about 12 short questions and creates your `my-brokerage/` folder: profile, lender grid, pipeline and compliance rules.
 7. In **Customize**, open **Connectors** and connect Gmail, Google Calendar and Google Drive.
 8. Paste a lead and say **"Loan Officer, take this one."**
-9. Set the four scheduled shifts in `scheduled-tasks/README.md`.
+9. Set the five scheduled shifts in `scheduled-tasks/README.md`.
 
 Using Claude Code instead? Run `/plugin install broker-staff --marketplace tibby007/broker-ai-staff`.
 
@@ -46,6 +46,7 @@ Prefer to start small? `extras/claude-project-version/` sets up just the Loan Of
 | Agent | What it does |
 | --- | --- |
 | **Business Loan Officer** | Takes the first conversation, builds the fact sheet, explains options in plain English, routes the deal |
+| **Chief of Staff** | Friday team meeting, scoreboard, next week's top 3, keeps every agent in sync |
 | **Executive Assistant** | 7 AM brief, inbox triage, calendar, meeting prep |
 | **Qualifying Agent** | Go, Go with conditions or Not yet, plus red flags and fixes |
 | **Lender Matcher** | Top 3 lenders from YOUR grid, and who to avoid |

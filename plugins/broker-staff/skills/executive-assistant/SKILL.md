@@ -55,7 +55,9 @@ YOUR TOP 3 MOVES
 3.
 
 SCHEDULED JOBS
-- Doc sweep / follow-up sweep / content batch: [ran, what's waiting for you, or "not run"]
+- Doc sweep / follow-up sweep / content batch / Friday team meeting: [ran, what's waiting for you, or "not run"]
+
+THIS WEEK'S TOP 3 (from the Chief of Staff's last team meeting, if there is one)
 ```
 
 Keep it skimmable in under a minute.
