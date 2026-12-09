@@ -1,5 +1,7 @@
 # The five scheduled shifts
 
+Easiest way: at the end of "set me up", or any time, say **"set up my shifts"** and the Executive Assistant creates them with you. If it can't, use this table by hand.
+
 In Claude Desktop, open the **Cowork** tab, then **Scheduled**, and create these. Scheduled tasks run while your computer is awake and Claude Desktop is open. The Executive Assistant's 7 AM brief tells you what the other jobs left for you.
 
 | Shift | Agent | When | What to type |
