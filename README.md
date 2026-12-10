@@ -27,6 +27,11 @@ No GitHub account needed.
 
 ## Install (about 10 minutes)
 
+**Easiest, no git needed:** download [broker-staff.zip](https://github.com/tibby007/broker-ai-staff/raw/main/downloads/broker-staff.zip), then in Claude open **Customize**, then **Plugins**, click **Add**, choose **Upload plugin** and pick the file. Then skip to step 5 below.
+
+**Or add the marketplace:**
+
+
 1. Open Claude Desktop and click the **Cowork** tab.
 2. Open **Customize** in the left sidebar, then the **Plugins** tab.
 3. Click **Add**, choose **Add marketplace**, then **Add from a repository**, and enter: `tibby007/broker-ai-staff`
